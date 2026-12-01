@@ -88,6 +88,12 @@ void loop() {
   sensors_event_t a, g, temp;
   mpu.getEvent(&a, &g, &temp);
 
+  float tiltAngle = atan2(a.acceleration.x, a.acceleration.z); // the first parameter can change depending on which axis arrow on the sensor points up the slope of the panel
+  tiltAngle = tiltAngle * (180.0 / PI);
+  Serial.print("Tilt Angle: ");
+  Serial.print(tiltAngle);
+  Serial.println(" deg");
+
   Serial.print("Acceleration X: ");
   Serial.print(a.acceleration.x);
   Serial.print(", Y: ");

@@ -26,7 +26,7 @@ void setup() {
   }
 
   Serial.println("-- Default Test! --");
-  delayTime = 1000;
+  int delayTime = 1000;
 
   Serial.println();
 }

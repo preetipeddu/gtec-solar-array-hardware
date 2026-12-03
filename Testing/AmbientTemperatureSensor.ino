@@ -12,6 +12,8 @@
 
 Adafruit_BME280 bme; // I2C
 
+unsigned long delayTime;
+
 void setup() {
   // put your setup code here, to run once:
   Serial.begin(9600);
@@ -26,7 +28,7 @@ void setup() {
   }
 
   Serial.println("-- Default Test! --");
-  int delayTime = 1000;
+  delayTime = 1000;
 
   Serial.println();
 }

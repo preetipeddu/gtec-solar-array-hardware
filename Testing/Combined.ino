@@ -14,8 +14,6 @@
 
 
 // Creating instances and variables
-#define SEALEVELPRESSURE_HPA (1013.25)
-
 Adafruit_BME280 bme; // I2C
 
 const int oneWireBus = 4; // GPIO where the DS18B20 is connected to
